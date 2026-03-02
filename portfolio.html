@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhu Shree T| Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+background:#1e293b;
+padding:15px 0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:35px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:100px 10%;
+}
+
+/* HOME */
+.home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.profile-img{
+width:250px;
+height:250px;
+object-fit:cover;
+border:5px solid #38bdf8;
+border-radius:15px;
+}
+
+.home-content{
+max-width:600px;
+}
+
+.home-content h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.home-content span{
+color:#38bdf8;
+}
+
+.home-content p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* COMMON SECTIONS */
+.about,.skills,.education,.projects,.social{
+background:#1e293b;
+flex-direction:column;
+text-align:center;
+}
+
+.skills-list, .project-list{
+display:flex;
+gap:25px;
+margin-top:25px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill-card, .project-card{
+background:#0f172a;
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+width:280px;
+}
+
+.skill-card:hover, .project-card:hover{
+background:#38bdf8;
+transform:translateY(-8px);
+}
+
+.edu-box{
+background:#0f172a;
+padding:20px;
+border-radius:15px;
+margin:15px 0;
+width:300px;
+}
+
+.social-buttons{
+margin-top:20px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.social-buttons a{
+padding:10px 20px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.instagram{background:#e1306c;}
+.linkedin{background:#0077b5;}
+.youtube{background:#ff0000;}
+
+.social-buttons a:hover{
+transform:scale(1.1);
+}
+
+footer{
+background:#0f172a;
+padding:15px;
+text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.home{
+flex-direction:column;
+text-align:center;
+}
+.profile-img{
+margin-bottom:30px;
+}
+.home-content h1{
+font-size:30px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#social">Social</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+<img src="C:\Users\Lenovo\Documents\IMG-20260302-WA0053.jpg" class="profile-img" alt="Profile Photo">
+
+<div class="home-content">
+<h1>Hello, I'm <span>Madhu Shree T</span></h1>
+<p>I am a <span id="typing"></span></p>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<h2>About Me</h2>
+<p style="max-width:600px;margin-top:15px;">
+I am a dedicated student learning Web Development and Python programming.
+I enjoy building modern and responsive websites.
+My goal is to become a professional Software Developer.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+<h2>My Skills</h2>
+<div class="skills-list">
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+<div class="skill-card">C</div>
+<div class="skill-card">C++</div>
+<div class="skill-card">python</div>
+<div class="skill-card">Data Base</div>
+<div class="skill-card">Java</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+<h2>My Education</h2>
+
+<div class="edu-box">
+<h3>BCA</h3>
+<p>Vidyavahini First Grade College</p>
+<p>2024 - 2027</p>
+</div>
+
+<div class="edu-box">
+<h3>PUC</h3>
+<p>Vidyanidhi PU College</p>
+<p>2022 - 2024</p>
+</div>
+
+<div class="edu-box">
+<h3>SSLC</h3>
+<p>Chethana Vidya Mandira School</p>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+<h2>My Projects</h2>
+
+<div class="project-list">
+
+<div class="project-card">
+<h3>Academic Projects</h3>
+<p>Major academic projects are currently in development.</p>
+<p><strong>Coming Soon...</strong></p>
+</div>
+
+<div class="project-card">
+<h3>Mini Programs</h3>
+<p>Small Python and Web mini programs will be uploaded soon.</p>
+<p><strong>Coming Soon...</strong></p>
+</div>
+
+</div>
+</section>
+
+<!-- SOCIAL -->
+<section class="social" id="social">
+<h2>Connect With Me</h2>
+
+<div class="social-buttons">
+<a href="https://www.instagram.com/madhu._thyagaraj?igsh=MTR1bHAyajFtMXE4MQ==">Instagram</a>
+<a href="https://www.linkedin.com/in/madhu-shree-t-47471b384">LinkedIn</a>
+<a href="https://youtube.com/@madhushreet-r3q?si=iI0kwqMR9avL73qW">YouTube</a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Madhu Shree T| Portfolio Website
+</footer>
+
+<script>
+const texts=["Web Developer"];
+let count=0;
+let index=0;
+let currentText="";
+let letter="";
+
+(function type(){
+if(count===texts.length){count=0;}
+currentText=texts[count];
+letter=currentText.slice(0,++index);
+document.getElementById("typing").textContent=letter;
+if(letter.length===currentText.length){
+count++;
+index=0;
+setTimeout(type,1000);
+}else{
+setTimeout(type,100);
+}
+})();
+</script>
+
+</body>
+</html>
